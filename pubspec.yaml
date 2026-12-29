@@ -1,9 +1,9 @@
 name: background_capability
 description: "A Flutter plugin that provides cross-platform access to background refresh capabilities on iOS and Android devices."
 version: 0.0.1
-homepage: https://github.com/rjs580/background_capability
-repository: https://github.com/rjs580/background_capability
-issue_tracker: https://github.com/rjs580/background_capability/issues
+homepage: https://github.com/rutvik-sanghavi/background_capability
+repository: https://github.com/rutvik-sanghavi/background_capability
+issue_tracker: https://github.com/rutvik-sanghavi/background_capability/issues
 
 environment:
   sdk: ^3.8.1
